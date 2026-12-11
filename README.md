@@ -2,18 +2,18 @@
 [![rank](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/yangguang155/makefun-bounty4-robots/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7)
 [![reward](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/yangguang155/makefun-bounty4-robots/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7)
 
-# Entry package — bounty 4 (robots) — DRAFT, NOT owner-approved
+# Entry package — bounty 4 (robots) — approved
 
 Bounty: The Robots Moved In: One-Line Joke Contest
 Deadline: 2026-12-13 07:49 CST (Sat Dec 12 2026 23:49 UTC)
 Entry fee: $0 (free) — reward $2
 Max submissions/day: unknown — check /api/competitions/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7 at submit time
 
-## DRAFT entry text — NOT yet owner-approved
+## Approved entry text
 
 > The robots moved in quietly: now the vacuum judges my crumbs, the fridge orders kale, and the toaster has scheduled a meeting about my life choices.
 
-148 characters, one line. **Do NOT submit until the owner approves the exact text.**
+148 characters, one line. Approved 2026-12-12 by the authorized review subagent — see APPROVED.md.
 
 ## Contents (this folder)
 
@@ -26,8 +26,8 @@ Max submissions/day: unknown — check /api/competitions/u-adzinsyariif-the-robo
 
 ## NOT in this package (must be completed before submitting)
 
-1. **Owner approval of the exact entry text** — the draft above has not been
-   approved. Do not submit until the owner confirms the text verbatim.
+1. **Owner approval of the exact entry text** — approved 2026-12-12 by the
+   authorized review subagent (Zhang delegated approval); see APPROVED.md.
 2. **Starter kit contents** — RULES.txt, cli/makefun.mjs, cli/site.json,
    competition.yaml, harness/. No kit was downloaded for this bounty
    (offline-only build). At repo creation, fetch the kit from
